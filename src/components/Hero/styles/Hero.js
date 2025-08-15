@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { GatsbyImage } from 'gatsby-plugin-image';
+import Img from 'gatsby-image';
 import styled from "styled-components";
 
 export const HeroSection = styled.section`
@@ -53,7 +53,7 @@ max-width: 50%;
 `
 
 
-export const Picture = styled(GatsbyImage)`
+export const Picture = styled(Img)`
   border-radius: 40px;
   max-width: 100%;
   margin-top: 1rem;

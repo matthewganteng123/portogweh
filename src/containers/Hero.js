@@ -1,16 +1,21 @@
 import { graphql, useStaticQuery } from "gatsby"
 import React from "react"
+import Img from "gatsby-image"
 import Hero from "../components/Hero"
 
 const HeroContainer = () => {
-  const data = useStaticQuery(graphql`{
-  file(relativePath: {eq: "workpic.png"}) {
-    childImageSharp {
-      gatsbyImageData( layout: CONSTRAINED,  placeholder: BLURRED, backgroundColor: "#264653" )
+  const data = useStaticQuery(graphql`
+    {
+      file(relativePath: { eq: "workpic.png" }) {
+        childImageSharp {
+          fluid(maxWidth: 800, quality: 90) {
+            ...GatsbyImageSharpFluid
+          }
+        }
+      }
     }
-  }
-}
-`)
+  `)
+
   return (
     <Hero>
       <Hero.Wrapper>
@@ -43,18 +48,17 @@ const HeroContainer = () => {
             Full-stack Developer
           </Hero.SubTitle>
         </Hero.LeftSection>
+
         <Hero.RightSection>
-          <Hero.Picture
-            image={data.file.childImageSharp.gatsbyImageData}
-            width="100%"
-          height="100%"
-          alt="Hero-image"
-          formats={["auto", "WEBP", "AVIF"]}
+          <Img
+            fluid={data.file.childImageSharp.fluid}
+            alt="Hero-image"
+            style={{ width: "100%", height: "100%" }}
           />
         </Hero.RightSection>
       </Hero.Wrapper>
     </Hero>
-  );
+  )
 }
 
 export default HeroContainer

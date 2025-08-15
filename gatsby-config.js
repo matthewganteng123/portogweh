@@ -5,7 +5,7 @@ require('dotenv').config({
 module.exports = {
   siteMetadata: {
     title: `Enyel Sequeira portfolio`,
-    description: `Enyel's porfolio to find latest works and news`,
+    description: `Enyel's portfolio to find latest works and news`,
     author: `Enyel Sequeira`,
     siteUrl: "https://enyelsequeira.com/",
   },
@@ -18,7 +18,6 @@ module.exports = {
         path: `${__dirname}/src/images`,
       },
     },
-    `gatsby-plugin-image`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
     {
@@ -36,7 +35,10 @@ module.exports = {
     {
       resolve: `gatsby-plugin-google-fonts`,
       options: {
-        fonts: [`inconsolata\:300,400,500,600,700,800,900`, `karla\:400,700`],
+        fonts: [
+          `inconsolata\:300,400,500,600,700,800,900`,
+          `karla\:400,700`
+        ],
         display: "swap",
       },
     },
@@ -49,6 +51,5 @@ module.exports = {
       },
     },
     `gatsby-plugin-styled-components`,
-
   ],
-}
+};

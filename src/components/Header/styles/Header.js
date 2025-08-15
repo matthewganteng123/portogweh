@@ -1,6 +1,7 @@
 import styled from "styled-components"
 import { Link as ReactScroll } from "react-scroll"
-import { GatsbyImage } from "gatsby-plugin-image";
+import Img from 'gatsby-image';
+
 import { Link } from "gatsby"
 
 export const Nav = styled.nav`
@@ -43,7 +44,7 @@ export const NavLogo = styled(ReactScroll)`
 
 
 `
-export const NavIcon = styled(GatsbyImage)`
+export const NavIcon = styled(Img)`
   margin: 1.5rem 0 2rem;
   width: 80px;
   border-radius: 50%;
