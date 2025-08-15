@@ -22,12 +22,7 @@ const Projects = () => {
                   </Card.Tags>
                 </Card.ContentInfo>
                 <Card.LinkContainer>
-                  <Card.Links target="_blank" rel="noopener" href={project.source}>
-                    Source
-                  </Card.Links>
-                  <Card.Links target="_blank" rel="noopener" href={project.visit}>
-                    Visit
-                  </Card.Links>
+                  
                 </Card.LinkContainer>
               </Card.CardContainer>
           ))}

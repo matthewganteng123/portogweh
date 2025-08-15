@@ -50,13 +50,13 @@ const AboutContainer = () => {
               animate={{ opacity: 1 }}
               transition={{ delay: 1.2, duration: 3 }}
             >
-              I am a web developer that comes from a teaching and{" "}
-              <About.BolderCharacter>Business background. </About.BolderCharacter>
-              Through my past experiences, I can balance the need of users and
-              businesses to understand their pain points and how I can
-              contribute as a{" "}
-              <About.BolderCharacter>Front-end developer </About.BolderCharacter>
-              and solve their problems.
+              Saya mengenal dunia teknologi saat usia saya 12 tahun saya sangat suka dengan teknologi saat saya pertama kali 
+              mengenal{" "}
+              <About.BolderCharacter>Teknologi. </About.BolderCharacter>
+              Saya memutuskan untu memasuki dunia programing saat saya masuk SMK di SMK karmel, saya memilih jurusan
+              RPL (rekayasa perangkat lunak) yang membuat saya semakin menyukai dunia {" "}
+              <About.BolderCharacter>Programming. </About.BolderCharacter>
+            
             </About.Description>
 
             <About.Description
@@ -64,10 +64,10 @@ const AboutContainer = () => {
               animate={{ opacity: 1 }}
               transition={{ delay: 1.4, duration: 3 }}
             >
-              I've worked with a wide range of people from different backgrounds
-              and demographics. This has enabled me to adapt and become{" "}
-              <About.BolderCharacter>flexible </About.BolderCharacter>
-              in the workplace.
+             Tetapi saat saya berkuliah saya akan mengambil jurusan manajemen bisnis, keanpa? karena menurut saya manajemen yang cocok untuk di masa mendatang
+              sebab manajemen tidak akan tergantikan oleh AI atau semacamnya{" "}
+              <About.BolderCharacter></About.BolderCharacter>
+              .
             </About.Description>
 
             <About.Button to="/contact">Find more</About.Button>

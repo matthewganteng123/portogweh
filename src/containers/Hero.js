@@ -38,14 +38,14 @@ const HeroContainer = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 1.2, duration: 3 }}
           >
-            Enyel Sequeira
+            Juan Matthew Ciputra
           </Hero.Name>
           <Hero.SubTitle
             initial={{ x: "-100vw" }}
             animate={{ x: 0 }}
             transition={{ delay: 1, duration: 1.5 }}
           >
-            Full-stack Developer
+            This is my portfolio
           </Hero.SubTitle>
         </Hero.LeftSection>
 
