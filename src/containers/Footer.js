@@ -46,9 +46,7 @@ const FooterContainer = ({ siteAuthor }) => {
             <Footer.ListItem to="#Projects">Projects</Footer.ListItem>
             <Footer.ListItem to="/contact">Contact</Footer.ListItem>
           </Footer.List>
-          <Footer.Copyright>
-            © {new Date().getFullYear()} | {siteAuthor}
-          </Footer.Copyright>
+         
         </Footer.BottomBar>
       </Footer.Wrapper>
     </Footer>

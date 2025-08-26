@@ -1,11 +1,11 @@
-import FacebookIcon from "@material-ui/icons/Facebook"
-import GitHubIcon from "@material-ui/icons/GitHub"
-import InstagramIcon from "@material-ui/icons/Instagram"
-import LinkedInIcon from "@material-ui/icons/LinkedIn"
-import TwitterIcon from "@material-ui/icons/Twitter"
-import WorkIcon from "@material-ui/icons/Work"
-import React from "react"
-import Social from "../components/Social"
+import FacebookIcon from "@material-ui/icons/Facebook";
+import GitHubIcon from "@material-ui/icons/GitHub";
+import InstagramIcon from "@material-ui/icons/Instagram";
+import LinkedInIcon from "@material-ui/icons/LinkedIn";
+import TwitterIcon from "@material-ui/icons/Twitter";
+import WorkIcon from "@material-ui/icons/Work";
+import React from "react";
+import Social from "../components/Social";
 
 const SocialContainer = () => {
   return (
@@ -21,7 +21,7 @@ const SocialContainer = () => {
               <Social.LinksTitle
                 target="_blank"
                 rel="noopener"
-                href="https://twitter.com/enyelsequeira?lang=en"
+                href="https://x.com/Juanmatthew14"
               >
                 Twitter
               </Social.LinksTitle>
@@ -33,7 +33,7 @@ const SocialContainer = () => {
               <Social.LinksTitle
                 target="_blank"
                 rel="noopener"
-                href="https://www.facebook.com/enyel.sequeira/"
+                href="https://www.facebook.com/share/1GUbKUBekW/"
               >
                 Facebook
               </Social.LinksTitle>
@@ -45,7 +45,7 @@ const SocialContainer = () => {
               <Social.LinksTitle
                 target="_blank"
                 rel="noopener"
-                href="https://www.instagram.com/e.s.codes/?hl=en"
+                href="https://www.instagram.com/matthew_azahh?igsh=MTg3N3ZkMWZobWQ4bw=="
               >
                 Instagram
               </Social.LinksTitle>
@@ -57,9 +57,9 @@ const SocialContainer = () => {
               <Social.LinksTitle
                 target="_blank"
                 rel="noopener"
-                href="https://github.com/enyelsequeira"
+                href="https://www.tiktok.com/@matthew_60fps"
               >
-                Github
+                Tiktok
               </Social.LinksTitle>
               <Social.Logo>
                 <GitHubIcon style={{ fontSize: 30 }} />
@@ -69,7 +69,7 @@ const SocialContainer = () => {
               <Social.LinksTitle
                 target="_blank"
                 rel="noopener"
-                href="https://www.linkedin.com/in/enyel-sequeira-333a60100/"
+                href="https://www.linkedin.com/in/matthew-86562337b/"
               >
                 LinkedIn
               </Social.LinksTitle>
@@ -93,7 +93,7 @@ const SocialContainer = () => {
         </Social.GridContainer>
       </Social.Wrapper>
     </Social>
-  )
-}
+  );
+};
 
-export default SocialContainer
+export default SocialContainer;

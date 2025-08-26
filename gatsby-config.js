@@ -4,9 +4,9 @@ require('dotenv').config({
 
 module.exports = {
   siteMetadata: {
-    title: `Enyel Sequeira portfolio`,
+    title: `Matthew Portofolio`,
     description: `Enyel's portfolio to find latest works and news`,
-    author: `Enyel Sequeira`,
+    author: `Matthew`,
     siteUrl: "https://enyelsequeira.com/",
   },
   plugins: [
